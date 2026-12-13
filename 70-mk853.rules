@@ -1,0 +1,2 @@
+# Fantech MK853 MaxPower (Sino Wealth 258a:002a): let the logged-in user set lighting
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="258a", ATTRS{idProduct}=="002a", MODE="0660", TAG+="uaccess"
