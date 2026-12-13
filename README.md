@@ -17,8 +17,6 @@ cd mk853-rgb
 sudo ./install.sh     # installs udev rule + ~/.local/bin/mk853
 ```
 
-Without sudo, `./install.sh` only installs the command. Your user then can't open the device until the udev rule `70-mk853.rules` is in `/etc/udev/rules.d/`.
-
 ## Usage
 
 ```sh
