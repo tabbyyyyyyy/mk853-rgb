@@ -62,7 +62,8 @@ mk853 on                      # restore what was there before `off`
 | 19 | left-side | left side lit |
 | 1a | show-7 | light show |
 
-Effects may be incorrect as i only briefly viewed them
+Effects may be incorrect as I only briefly viewed them.
+
 `00` behaves like `01` (static). Ids above `1a` turn the lights off
 
 ## Protocol
