@@ -31,8 +31,6 @@ mk853 off                     # lights off (remembers current setting)
 mk853 on                      # restore what was there before `off`
 ```
 
-Turn the lights off at night with a systemd user timer or cron (`mk853 off` / `mk853 on`).
-
 ## Effects
 
 | id | name | looks like |
@@ -64,7 +62,8 @@ Turn the lights off at night with a systemd user timer or cron (`mk853 off` / `m
 | 19 | left-side | left side lit |
 | 1a | show-7 | light show |
 
-`00` behaves like `01` (static). Ids above `1a` turn the lights off.
+Effects may be incorrect as i only briefly viewed them
+`00` behaves like `01` (static). Ids above `1a` turn the lights off
 
 ## Protocol
 
