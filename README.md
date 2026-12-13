@@ -8,7 +8,6 @@ tool sets the effect, speed and brightness straight over USB HID.
 - Single Python file, standard library only, no daemon
 - Settings are stored in the keyboard and survive replugging
 
-> Colour can't be set. This board uses fixed-colour ("rainbow") LEDs, with each key's colour set in hardware.
 
 ## Install
 
